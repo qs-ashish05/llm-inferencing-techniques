@@ -1,0 +1,6 @@
+curl -L -o cmake/Dependencies.cmake \
+    https://raw.githubusercontent.com/RivaanRawat/inference-engineering-tut/main/cmake/Dependencies.cmake
+
+
+    curl -L -o cmake/llama-startup.patch \
+    https://raw.githubusercontent.com/RivaanRawat/inference-engineering-tut/main/cmake/llama-startup.patch
